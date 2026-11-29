@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_update": "2026-11-28T14:26:02.492980-03:00",
+    "last_update": "2026-11-29T14:30:22.827489-03:00",
     "total_catalog_count": 1000
   },
-  "ai_analysis": "Las reservas internacionales alcanzan 48.748,0 millones de USD. El tipo de cambio mayorista se sitúa en 1.600,88 ARS/USD, con el minorista en 1.628,21 ARS/USD. Las tasas de interés de referencia como BADLAR y TM20 operan alrededor del 23,0%, con depósitos a 30 días en 21,29%. La tasa de préstamos personales es 62,44%. Este escenario sugiere una política monetaria con tasas nominales bajas, implicando un ajuste inflacionario significativo o tasas reales negativas, mientras la base monetaria es 45.894.059,0 millones de ARS.",
+  "ai_analysis": "Reservas internacionales registran 48.748,0 millones de USD. El tipo de cambio minorista se sitúa en 1.628,21 ARS/USD, con el mayorista en 1.600,8752 ARS/USD. Las tasas de interés nominales, como la BADLAR al 23,0% y depósitos a 30 días al 21,29%, reflejan un escenario de expectativas de baja inflación o tasas reales fuertemente negativas, contrastando con la significativa depreciación nominal acumulada. La base monetaria alcanza 45.894.059,0 millones de ARS.",
   "ai_title": "Resumen macroeconómico",
   "mora_segmentos": {
     "mora_familias": 12.8,
@@ -241,8 +241,8 @@
       "unidadExpresion": "Índice base 2.2.02=1",
       "moneda": "ML",
       "primerFechaInformada": "2002-02-02",
-      "ultFechaInformada": "2026-11-28",
-      "ultValorInformado": 878.94278455014
+      "ultFechaInformada": "2026-11-29",
+      "ultValorInformado": 879.58058605346
     },
     {
       "idVariable": 31,
@@ -253,7 +253,7 @@
       "unidadExpresion": "En ARS",
       "moneda": "ML",
       "primerFechaInformada": "2016-03-31",
-      "ultFechaInformada": "2026-11-28",
+      "ultFechaInformada": "2026-11-29",
       "ultValorInformado": 2218.01
     },
     {
@@ -93327,8 +93327,8 @@
     {
       "idVariable": 30,
       "descripcion": "Coeficiente de estabilización de referencia (base 2.2.02=1)",
-      "ultValorInformado": 878.94278455014,
-      "ultFechaInformada": "2026-11-28",
+      "ultValorInformado": 879.58058605346,
+      "ultFechaInformada": "2026-11-29",
       "unidadExpresion": "Índice base 2.2.02=1",
       "categoria": "Principales Variables"
     },
@@ -93336,7 +93336,7 @@
       "idVariable": 31,
       "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
       "ultValorInformado": 2218.01,
-      "ultFechaInformada": "2026-11-28",
+      "ultFechaInformada": "2026-11-29",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
@@ -93344,7 +93344,7 @@
       "idVariable": 32,
       "descripcion": "Unidad de vivienda (base 31.3.16=14.05)",
       "ultValorInformado": 1618.8,
-      "ultFechaInformada": "2026-11-28",
+      "ultFechaInformada": "2026-11-29",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
@@ -93359,16 +93359,16 @@
     {
       "idVariable": 40,
       "descripcion": "Índice para Contratos de Locación (base 30.6.20=1)",
-      "ultValorInformado": 37.82,
-      "ultFechaInformada": "2026-11-28",
+      "ultValorInformado": 37.85,
+      "ultFechaInformada": "2026-11-29",
       "unidadExpresion": "Índice base 30.6.20=1",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 43,
       "descripcion": "Tasa de interés Comunicado P 14.290 (Uso de justicia)",
-      "ultValorInformado": 28067.2203,
-      "ultFechaInformada": "2026-11-28",
+      "ultValorInformado": 28081.0177,
+      "ultFechaInformada": "2026-11-29",
       "unidadExpresion": "En porcentaje",
       "categoria": "Principales Variables"
     },
