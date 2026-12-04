@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_update": "2026-12-03T08:04:40.147123-03:00",
+    "last_update": "2026-12-04T14:47:56.015485-03:00",
     "total_catalog_count": 1000
   },
   "ai_analysis": "El análisis no pudo ser generado.",
@@ -241,8 +241,8 @@
       "unidadExpresion": "Índice base 2.2.02=1",
       "moneda": "ML",
       "primerFechaInformada": "2002-02-02",
-      "ultFechaInformada": "2026-12-03",
-      "ultValorInformado": 882.13642360883
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 882.77654256423
     },
     {
       "idVariable": 31,
@@ -253,8 +253,8 @@
       "unidadExpresion": "En ARS",
       "moneda": "ML",
       "primerFechaInformada": "2016-03-31",
-      "ultFechaInformada": "2026-12-03",
-      "ultValorInformado": 2226.07
+      "ultFechaInformada": "2026-12-04",
+      "ultValorInformado": 2227.68
     },
     {
       "idVariable": 114,
@@ -93327,24 +93327,24 @@
     {
       "idVariable": 30,
       "descripcion": "Coeficiente de estabilización de referencia (base 2.2.02=1)",
-      "ultValorInformado": 882.13642360883,
-      "ultFechaInformada": "2026-12-03",
+      "ultValorInformado": 882.77654256423,
+      "ultFechaInformada": "2026-12-04",
       "unidadExpresion": "Índice base 2.2.02=1",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 31,
       "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
-      "ultValorInformado": 2226.07,
-      "ultFechaInformada": "2026-12-03",
+      "ultValorInformado": 2227.68,
+      "ultFechaInformada": "2026-12-04",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 32,
       "descripcion": "Unidad de vivienda (base 31.3.16=14.05)",
-      "ultValorInformado": 1623.35,
-      "ultFechaInformada": "2026-12-03",
+      "ultValorInformado": 1624.27,
+      "ultFechaInformada": "2026-12-04",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
@@ -93359,8 +93359,8 @@
     {
       "idVariable": 40,
       "descripcion": "Índice para Contratos de Locación (base 30.6.20=1)",
-      "ultValorInformado": 37.95,
-      "ultFechaInformada": "2026-12-03",
+      "ultValorInformado": 37.97,
+      "ultFechaInformada": "2026-12-04",
       "unidadExpresion": "Índice base 30.6.20=1",
       "categoria": "Principales Variables"
     },
