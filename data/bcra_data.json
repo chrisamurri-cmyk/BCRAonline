@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_update": "2026-12-05T14:50:19.871803-03:00",
+    "last_update": "2026-12-06T14:43:13.831979-03:00",
     "total_catalog_count": 1000
   },
   "ai_analysis": "El análisis no pudo ser generado.",
@@ -241,8 +241,8 @@
       "unidadExpresion": "Índice base 2.2.02=1",
       "moneda": "ML",
       "primerFechaInformada": "2002-02-02",
-      "ultFechaInformada": "2026-12-05",
-      "ultValorInformado": 883.41712601953
+      "ultFechaInformada": "2026-12-06",
+      "ultValorInformado": 884.0581743118
     },
     {
       "idVariable": 31,
@@ -253,7 +253,7 @@
       "unidadExpresion": "En ARS",
       "moneda": "ML",
       "primerFechaInformada": "2016-03-31",
-      "ultFechaInformada": "2026-12-05",
+      "ultFechaInformada": "2026-12-06",
       "ultValorInformado": 2229.3
     },
     {
@@ -93331,8 +93331,8 @@
     {
       "idVariable": 30,
       "descripcion": "Coeficiente de estabilización de referencia (base 2.2.02=1)",
-      "ultValorInformado": 883.41712601953,
-      "ultFechaInformada": "2026-12-05",
+      "ultValorInformado": 884.0581743118,
+      "ultFechaInformada": "2026-12-06",
       "unidadExpresion": "Índice base 2.2.02=1",
       "categoria": "Principales Variables"
     },
@@ -93340,7 +93340,7 @@
       "idVariable": 31,
       "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
       "ultValorInformado": 2229.3,
-      "ultFechaInformada": "2026-12-05",
+      "ultFechaInformada": "2026-12-06",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
@@ -93348,7 +93348,7 @@
       "idVariable": 32,
       "descripcion": "Unidad de vivienda (base 31.3.16=14.05)",
       "ultValorInformado": 1625.18,
-      "ultFechaInformada": "2026-12-05",
+      "ultFechaInformada": "2026-12-06",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
@@ -93363,16 +93363,16 @@
     {
       "idVariable": 40,
       "descripcion": "Índice para Contratos de Locación (base 30.6.20=1)",
-      "ultValorInformado": 38.0,
-      "ultFechaInformada": "2026-12-05",
+      "ultValorInformado": 38.02,
+      "ultFechaInformada": "2026-12-06",
       "unidadExpresion": "Índice base 30.6.20=1",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 43,
       "descripcion": "Tasa de interés Comunicado P 14.290 (Uso de justicia)",
-      "ultValorInformado": 28167.2851,
-      "ultFechaInformada": "2026-12-05",
+      "ultValorInformado": 28182.2456,
+      "ultFechaInformada": "2026-12-06",
       "unidadExpresion": "En porcentaje",
       "categoria": "Principales Variables"
     },
