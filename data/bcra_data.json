@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_update": "2026-12-16T16:21:30.817868-03:00",
+    "last_update": "2026-12-17T12:40:51.108266-03:00",
     "total_catalog_count": 1000
   },
   "ai_analysis": "El análisis no pudo ser generado.",
@@ -25,8 +25,8 @@
       "unidadExpresion": "En millones de USD",
       "moneda": "ME",
       "primerFechaInformada": "1996-01-03",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 49688.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 49734.0
     },
     {
       "idVariable": 4,
@@ -37,8 +37,8 @@
       "unidadExpresion": "Pesos argentinos por dólar estadounidense",
       "moneda": "ML",
       "primerFechaInformada": "2010-06-01",
-      "ultFechaInformada": "2026-12-15",
-      "ultValorInformado": 1653.98
+      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 1646.68
     },
     {
       "idVariable": 5,
@@ -49,8 +49,8 @@
       "unidadExpresion": "Pesos argentinos por dólar estadounidense",
       "moneda": "ML",
       "primerFechaInformada": "2002-03-04",
-      "ultFechaInformada": "2026-12-15",
-      "ultValorInformado": 1627.9758
+      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 1620.6107
     },
     {
       "idVariable": 7,
@@ -61,8 +61,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "1999-01-04",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 22.8125
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 23.6875
     },
     {
       "idVariable": 8,
@@ -73,8 +73,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "2017-01-02",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 23.375
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 24.125
     },
     {
       "idVariable": 11,
@@ -85,8 +85,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "1999-01-05",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 24.07
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 22.88
     },
     {
       "idVariable": 12,
@@ -97,8 +97,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "1985-08-26",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 21.41
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 22.31
     },
     {
       "idVariable": 13,
@@ -109,8 +109,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "2009-01-02",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 29.57
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 29.45
     },
     {
       "idVariable": 14,
@@ -121,8 +121,8 @@
       "unidadExpresion": "En porcentaje nominal anual",
       "moneda": "ML",
       "primerFechaInformada": "2010-07-01",
-      "ultFechaInformada": "2026-12-14",
-      "ultValorInformado": 65.99
+      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 62.96
     },
     {
       "idVariable": 15,
@@ -133,8 +133,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "ML",
       "primerFechaInformada": "1996-01-02",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 51677879.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 52219994.0
     },
     {
       "idVariable": 16,
@@ -145,8 +145,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "ML",
       "primerFechaInformada": "1996-01-02",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 31037775.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 31176851.0
     },
     {
       "idVariable": 17,
@@ -157,8 +157,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "ML",
       "primerFechaInformada": "1996-01-02",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 28235885.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 28355628.0
     },
     {
       "idVariable": 21,
@@ -169,8 +169,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "MEyML",
       "primerFechaInformada": "1999-12-30",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 264370276.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 264410900.0
     },
     {
       "idVariable": 24,
@@ -181,8 +181,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "MEyML",
       "primerFechaInformada": "1996-01-02",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 120243726.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 119290420.0
     },
     {
       "idVariable": 26,
@@ -193,8 +193,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "MEyML",
       "primerFechaInformada": "1996-04-01",
-      "ultFechaInformada": "2026-12-11",
-      "ultValorInformado": 157504675.0
+      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 157559512.0
     },
     {
       "idVariable": 27,
@@ -241,8 +241,8 @@
       "unidadExpresion": "Índice base 2.2.02=1",
       "moneda": "ML",
       "primerFechaInformada": "2002-02-02",
-      "ultFechaInformada": "2026-12-16",
-      "ultValorInformado": 890.27605952688
+      "ultFechaInformada": "2026-12-17",
+      "ultValorInformado": 890.70374206907
     },
     {
       "idVariable": 31,
@@ -253,8 +253,8 @@
       "unidadExpresion": "En ARS",
       "moneda": "ML",
       "primerFechaInformada": "2016-03-31",
-      "ultFechaInformada": "2026-12-16",
-      "ultValorInformado": 2247.16
+      "ultFechaInformada": "2026-12-17",
+      "ultValorInformado": 2248.24
     },
     {
       "idVariable": 114,
@@ -265,8 +265,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "ML",
       "primerFechaInformada": "2002-12-31",
-      "ultFechaInformada": "2026-12-10",
-      "ultValorInformado": 22857457.0
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 22889808.0
     },
     {
       "idVariable": 115,
@@ -277,8 +277,8 @@
       "unidadExpresion": "En millones de ARS",
       "moneda": "ML",
       "primerFechaInformada": "2002-12-31",
-      "ultFechaInformada": "2026-12-10",
-      "ultValorInformado": 23523365.0
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 23410501.0
     },
     {
       "idVariable": 123,
@@ -289,8 +289,8 @@
       "unidadExpresion": "En millones de USD",
       "moneda": "ME",
       "primerFechaInformada": "2002-12-31",
-      "ultFechaInformada": "2026-12-10",
-      "ultValorInformado": 580.0
+      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 596.0
     },
     {
       "idVariable": 883,
@@ -331,10 +331,6 @@
   ],
   "history": {
     "1": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 39679.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 39697.0
@@ -4330,13 +4326,13 @@
       {
         "fecha": "2026-12-11",
         "valor": 49688.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 49734.0
       }
     ],
     "4": [
-      {
-        "fecha": "2022-10-27",
-        "valor": 162.3
-      },
       {
         "fecha": "2022-10-28",
         "valor": 162.59
@@ -8332,13 +8328,13 @@
       {
         "fecha": "2026-12-15",
         "valor": 1653.98
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 1646.68
       }
     ],
     "5": [
-      {
-        "fecha": "2022-10-27",
-        "valor": 155.6983
-      },
       {
         "fecha": "2022-10-28",
         "valor": 156.0167
@@ -12334,13 +12330,13 @@
       {
         "fecha": "2026-12-15",
         "valor": 1627.9758
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 1620.6107
       }
     ],
     "7": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 69.25
-      },
       {
         "fecha": "2022-10-27",
         "valor": 68.9375
@@ -16336,13 +16332,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 22.8125
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 23.6875
       }
     ],
     "8": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 66.5
-      },
       {
         "fecha": "2022-10-27",
         "valor": 66.5
@@ -20338,13 +20334,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 23.375
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 24.125
       }
     ],
     "11": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 56.46
-      },
       {
         "fecha": "2022-10-27",
         "valor": 60.72
@@ -24303,7 +24299,7 @@
       },
       {
         "fecha": "2026-11-27",
-        "valor": 21.91
+        "valor": 21.69
       },
       {
         "fecha": "2026-11-30",
@@ -24340,13 +24336,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 24.07
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 22.88
       }
     ],
     "12": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 69.59
-      },
       {
         "fecha": "2022-10-27",
         "valor": 70.15
@@ -28342,13 +28338,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 21.41
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 22.31
       }
     ],
     "13": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 72.07
-      },
       {
         "fecha": "2022-10-27",
         "valor": 71.44
@@ -32319,7 +32315,7 @@
       },
       {
         "fecha": "2026-12-02",
-        "valor": 28.14
+        "valor": 28.13
       },
       {
         "fecha": "2026-12-03",
@@ -32339,18 +32335,18 @@
       },
       {
         "fecha": "2026-12-11",
-        "valor": 29.44
+        "valor": 29.43
       },
       {
         "fecha": "2026-12-14",
         "valor": 29.57
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 29.45
       }
     ],
     "14": [
-      {
-        "fecha": "2022-10-26",
-        "valor": 79.47
-      },
       {
         "fecha": "2022-10-27",
         "valor": 80.4
@@ -36341,18 +36337,18 @@
       },
       {
         "fecha": "2026-12-11",
-        "valor": 63.19
+        "valor": 63.11
       },
       {
         "fecha": "2026-12-14",
-        "valor": 65.99
+        "valor": 66.12
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 62.96
       }
     ],
     "15": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 4173457.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 4207326.0
@@ -40348,13 +40344,13 @@
       {
         "fecha": "2026-12-11",
         "valor": 51677879.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 52219994.0
       }
     ],
     "16": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 3215411.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 3218329.0
@@ -44350,13 +44346,13 @@
       {
         "fecha": "2026-12-11",
         "valor": 31037775.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 31176851.0
       }
     ],
     "17": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 2907018.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 2905995.0
@@ -48339,7 +48335,7 @@
       },
       {
         "fecha": "2026-12-04",
-        "valor": 27847127.0
+        "valor": 27843255.0
       },
       {
         "fecha": "2026-12-09",
@@ -48347,18 +48343,18 @@
       },
       {
         "fecha": "2026-12-10",
-        "valor": 28042101.0
+        "valor": 28042103.0
       },
       {
         "fecha": "2026-12-11",
-        "valor": 28235885.0
+        "valor": 28234496.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 28355628.0
       }
     ],
     "21": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 20223575.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 20319997.0
@@ -52177,83 +52173,83 @@
       },
       {
         "fecha": "2026-10-01",
-        "valor": 246757310.0
+        "valor": 246758126.0
       },
       {
         "fecha": "2026-10-02",
-        "valor": 246117155.0
+        "valor": 246117721.0
       },
       {
         "fecha": "2026-10-05",
-        "valor": 244037051.0
+        "valor": 244035811.0
       },
       {
         "fecha": "2026-10-06",
-        "valor": 244684146.0
+        "valor": 244683988.0
       },
       {
         "fecha": "2026-10-07",
-        "valor": 243484735.0
+        "valor": 243524710.0
       },
       {
         "fecha": "2026-10-08",
-        "valor": 243922644.0
+        "valor": 243922648.0
       },
       {
         "fecha": "2026-10-09",
-        "valor": 242799010.0
+        "valor": 242798866.0
       },
       {
         "fecha": "2026-10-13",
-        "valor": 243877685.0
+        "valor": 243874777.0
       },
       {
         "fecha": "2026-10-14",
-        "valor": 245142428.0
+        "valor": 245141620.0
       },
       {
         "fecha": "2026-10-15",
-        "valor": 247042617.0
+        "valor": 247043781.0
       },
       {
         "fecha": "2026-10-16",
-        "valor": 246895115.0
+        "valor": 246896690.0
       },
       {
         "fecha": "2026-10-19",
-        "valor": 247982438.0
+        "valor": 248016438.0
       },
       {
         "fecha": "2026-10-20",
-        "valor": 248362655.0
+        "valor": 248363403.0
       },
       {
         "fecha": "2026-10-21",
-        "valor": 249211478.0
+        "valor": 249212098.0
       },
       {
         "fecha": "2026-10-22",
-        "valor": 249817984.0
+        "valor": 249817865.0
       },
       {
         "fecha": "2026-10-23",
-        "valor": 249796417.0
+        "valor": 249795112.0
       },
       {
         "fecha": "2026-10-26",
-        "valor": 250616371.0
+        "valor": 250616070.0
       },
       {
         "fecha": "2026-10-27",
-        "valor": 251263501.0
+        "valor": 251262917.0
       },
       {
         "fecha": "2026-10-28",
-        "valor": 251796481.0
+        "valor": 251797288.0
       },
       {
         "fecha": "2026-10-29",
-        "valor": 253141972.0
+        "valor": 253142219.0
       },
       {
         "fecha": "2026-10-30",
@@ -52337,11 +52333,11 @@
       },
       {
         "fecha": "2026-12-03",
-        "valor": 264332591.0
+        "valor": 264333008.0
       },
       {
         "fecha": "2026-12-04",
-        "valor": 264705586.0
+        "valor": 264675201.0
       },
       {
         "fecha": "2026-12-09",
@@ -52349,18 +52345,18 @@
       },
       {
         "fecha": "2026-12-10",
-        "valor": 262888783.0
+        "valor": 262902780.0
       },
       {
         "fecha": "2026-12-11",
-        "valor": 264370276.0
+        "valor": 264598642.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 264410900.0
       }
     ],
     "24": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 9598196.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 9605465.0
@@ -56251,7 +56247,7 @@
       },
       {
         "fecha": "2026-10-28",
-        "valor": 119967181.0
+        "valor": 119967179.0
       },
       {
         "fecha": "2026-10-29",
@@ -56351,18 +56347,18 @@
       },
       {
         "fecha": "2026-12-10",
-        "valor": 119913945.0
+        "valor": 119914139.0
       },
       {
         "fecha": "2026-12-11",
-        "valor": 120243726.0
+        "valor": 120338795.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 119290420.0
       }
     ],
     "26": [
-      {
-        "fecha": "2022-10-25",
-        "valor": 6804831.0
-      },
       {
         "fecha": "2022-10-26",
         "valor": 6843042.0
@@ -60093,87 +60089,87 @@
       },
       {
         "fecha": "2026-09-01",
-        "valor": 144738918.0
+        "valor": 145112563.0
       },
       {
         "fecha": "2026-09-02",
-        "valor": 144125790.0
+        "valor": 144499163.0
       },
       {
         "fecha": "2026-09-03",
-        "valor": 143691262.0
+        "valor": 144063790.0
       },
       {
         "fecha": "2026-09-04",
-        "valor": 143634982.0
+        "valor": 144008810.0
       },
       {
         "fecha": "2026-09-07",
-        "valor": 141806208.0
+        "valor": 142209686.0
       },
       {
         "fecha": "2026-09-08",
-        "valor": 142214311.0
+        "valor": 142588817.0
       },
       {
         "fecha": "2026-09-09",
-        "valor": 142740088.0
+        "valor": 143115835.0
       },
       {
         "fecha": "2026-09-10",
-        "valor": 142925677.0
+        "valor": 143300900.0
       },
       {
         "fecha": "2026-09-11",
-        "valor": 143179685.0
+        "valor": 143554142.0
       },
       {
         "fecha": "2026-09-14",
-        "valor": 143792109.0
+        "valor": 144166669.0
       },
       {
         "fecha": "2026-09-15",
-        "valor": 144232667.0
+        "valor": 144606325.0
       },
       {
         "fecha": "2026-09-16",
-        "valor": 144424056.0
+        "valor": 144798314.0
       },
       {
         "fecha": "2026-09-17",
-        "valor": 144589624.0
+        "valor": 144965615.0
       },
       {
         "fecha": "2026-09-18",
-        "valor": 145285025.0
+        "valor": 145661596.0
       },
       {
         "fecha": "2026-09-21",
-        "valor": 145756503.0
+        "valor": 146133716.0
       },
       {
         "fecha": "2026-09-22",
-        "valor": 146197993.0
+        "valor": 146573387.0
       },
       {
         "fecha": "2026-09-23",
-        "valor": 146519408.0
+        "valor": 146895450.0
       },
       {
         "fecha": "2026-09-24",
-        "valor": 147477069.0
+        "valor": 147853717.0
       },
       {
         "fecha": "2026-09-25",
-        "valor": 147167172.0
+        "valor": 147545115.0
       },
       {
         "fecha": "2026-09-28",
-        "valor": 147907702.0
+        "valor": 148285305.0
       },
       {
         "fecha": "2026-09-29",
-        "valor": 148773048.0
+        "valor": 149150993.0
       },
       {
         "fecha": "2026-09-30",
@@ -60181,83 +60177,83 @@
       },
       {
         "fecha": "2026-10-01",
-        "valor": 149349125.0
+        "valor": 149342680.0
       },
       {
         "fecha": "2026-10-02",
-        "valor": 149320849.0
+        "valor": 149304540.0
       },
       {
         "fecha": "2026-10-05",
-        "valor": 148685571.0
+        "valor": 148685560.0
       },
       {
         "fecha": "2026-10-06",
-        "valor": 148938066.0
+        "valor": 148938018.0
       },
       {
         "fecha": "2026-10-07",
-        "valor": 148082815.0
+        "valor": 148082919.0
       },
       {
         "fecha": "2026-10-08",
-        "valor": 148056800.0
+        "valor": 148050691.0
       },
       {
         "fecha": "2026-10-09",
-        "valor": 146933433.0
+        "valor": 146931832.0
       },
       {
         "fecha": "2026-10-13",
-        "valor": 147558849.0
+        "valor": 147563952.0
       },
       {
         "fecha": "2026-10-14",
-        "valor": 147903743.0
+        "valor": 147906525.0
       },
       {
         "fecha": "2026-10-15",
-        "valor": 147246673.0
+        "valor": 147247916.0
       },
       {
         "fecha": "2026-10-16",
-        "valor": 147686129.0
+        "valor": 147687549.0
       },
       {
         "fecha": "2026-10-19",
-        "valor": 148132245.0
+        "valor": 148131818.0
       },
       {
         "fecha": "2026-10-20",
-        "valor": 148850463.0
+        "valor": 148849436.0
       },
       {
         "fecha": "2026-10-21",
-        "valor": 149381629.0
+        "valor": 149380496.0
       },
       {
         "fecha": "2026-10-22",
-        "valor": 149676552.0
+        "valor": 149679452.0
       },
       {
         "fecha": "2026-10-23",
-        "valor": 150056174.0
+        "valor": 150057824.0
       },
       {
         "fecha": "2026-10-26",
-        "valor": 150727070.0
+        "valor": 150728932.0
       },
       {
         "fecha": "2026-10-27",
-        "valor": 151268057.0
+        "valor": 151271586.0
       },
       {
         "fecha": "2026-10-28",
-        "valor": 151536543.0
+        "valor": 151540503.0
       },
       {
         "fecha": "2026-10-29",
-        "valor": 151766270.0
+        "valor": 151767664.0
       },
       {
         "fecha": "2026-10-30",
@@ -60325,39 +60321,43 @@
       },
       {
         "fecha": "2026-11-27",
-        "valor": 157013984.0
+        "valor": 157017442.0
       },
       {
         "fecha": "2026-11-30",
-        "valor": 157826365.0
+        "valor": 157829823.0
       },
       {
         "fecha": "2026-12-01",
-        "valor": 158455530.0
+        "valor": 158458989.0
       },
       {
         "fecha": "2026-12-02",
-        "valor": 158083316.0
+        "valor": 158086774.0
       },
       {
         "fecha": "2026-12-03",
-        "valor": 157306855.0
+        "valor": 157312315.0
       },
       {
         "fecha": "2026-12-04",
-        "valor": 157326937.0
+        "valor": 157441837.0
       },
       {
         "fecha": "2026-12-09",
-        "valor": 156975737.0
+        "valor": 156979195.0
       },
       {
         "fecha": "2026-12-10",
-        "valor": 158054144.0
+        "valor": 158019472.0
       },
       {
         "fecha": "2026-12-11",
-        "valor": 157504675.0
+        "valor": 157554507.0
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 157559512.0
       }
     ],
     "27": [
@@ -77272,10 +77272,6 @@
     ],
     "114": [
       {
-        "fecha": "2022-10-24",
-        "valor": 984039.0
-      },
-      {
         "fecha": "2022-10-25",
         "valor": 986190.0
       },
@@ -81097,83 +81093,83 @@
       },
       {
         "fecha": "2026-10-01",
-        "valor": 22122628.0
+        "valor": 22122655.0
       },
       {
         "fecha": "2026-10-02",
-        "valor": 22143033.0
+        "valor": 22143062.0
       },
       {
         "fecha": "2026-10-05",
-        "valor": 22186437.0
+        "valor": 22186440.0
       },
       {
         "fecha": "2026-10-06",
-        "valor": 22168103.0
+        "valor": 22168160.0
       },
       {
         "fecha": "2026-10-07",
-        "valor": 22191031.0
+        "valor": 22191106.0
       },
       {
         "fecha": "2026-10-08",
-        "valor": 22234669.0
+        "valor": 22234737.0
       },
       {
         "fecha": "2026-10-09",
-        "valor": 22291069.0
+        "valor": 22291098.0
       },
       {
         "fecha": "2026-10-13",
-        "valor": 22260997.0
+        "valor": 22261030.0
       },
       {
         "fecha": "2026-10-14",
-        "valor": 22294513.0
+        "valor": 22294528.0
       },
       {
         "fecha": "2026-10-15",
-        "valor": 22304548.0
+        "valor": 22304562.0
       },
       {
         "fecha": "2026-10-16",
-        "valor": 22343008.0
+        "valor": 22343038.0
       },
       {
         "fecha": "2026-10-19",
-        "valor": 22402021.0
+        "valor": 22402050.0
       },
       {
         "fecha": "2026-10-20",
-        "valor": 22434772.0
+        "valor": 22434799.0
       },
       {
         "fecha": "2026-10-21",
-        "valor": 22448397.0
+        "valor": 22448408.0
       },
       {
         "fecha": "2026-10-22",
-        "valor": 22471827.0
+        "valor": 22471846.0
       },
       {
         "fecha": "2026-10-23",
-        "valor": 22469846.0
+        "valor": 22469867.0
       },
       {
         "fecha": "2026-10-26",
-        "valor": 22517807.0
+        "valor": 22517812.0
       },
       {
         "fecha": "2026-10-27",
-        "valor": 22531321.0
+        "valor": 22531324.0
       },
       {
         "fecha": "2026-10-28",
-        "valor": 22585954.0
+        "valor": 22585957.0
       },
       {
         "fecha": "2026-10-29",
-        "valor": 22578936.0
+        "valor": 22578939.0
       },
       {
         "fecha": "2026-10-30",
@@ -81241,42 +81237,42 @@
       },
       {
         "fecha": "2026-11-27",
-        "valor": 22925336.0
+        "valor": 22925546.0
       },
       {
         "fecha": "2026-11-30",
-        "valor": 22870552.0
+        "valor": 22870761.0
       },
       {
         "fecha": "2026-12-01",
-        "valor": 22860255.0
+        "valor": 22860464.0
       },
       {
         "fecha": "2026-12-02",
-        "valor": 22873352.0
+        "valor": 22873561.0
       },
       {
         "fecha": "2026-12-03",
-        "valor": 22894194.0
+        "valor": 22894403.0
       },
       {
         "fecha": "2026-12-04",
-        "valor": 22871586.0
+        "valor": 22871731.0
       },
       {
         "fecha": "2026-12-09",
-        "valor": 22942669.0
+        "valor": 22942879.0
       },
       {
         "fecha": "2026-12-10",
-        "valor": 22857457.0
+        "valor": 22857791.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "valor": 22889808.0
       }
     ],
     "115": [
-      {
-        "fecha": "2022-10-24",
-        "valor": 1773397.0
-      },
       {
         "fecha": "2022-10-25",
         "valor": 1819828.0
@@ -85099,11 +85095,11 @@
       },
       {
         "fecha": "2026-10-01",
-        "valor": 25704998.0
+        "valor": 25700158.0
       },
       {
         "fecha": "2026-10-02",
-        "valor": 25740002.0
+        "valor": 25723611.0
       },
       {
         "fecha": "2026-10-05",
@@ -85111,71 +85107,71 @@
       },
       {
         "fecha": "2026-10-06",
-        "valor": 25429836.0
+        "valor": 25429715.0
       },
       {
         "fecha": "2026-10-07",
-        "valor": 24532491.0
+        "valor": 24532546.0
       },
       {
         "fecha": "2026-10-08",
-        "valor": 24303927.0
+        "valor": 24297767.0
       },
       {
         "fecha": "2026-10-09",
-        "valor": 22901023.0
+        "valor": 22899555.0
       },
       {
         "fecha": "2026-10-13",
-        "valor": 22751061.0
+        "valor": 22754790.0
       },
       {
         "fecha": "2026-10-14",
-        "valor": 23145272.0
+        "valor": 23148074.0
       },
       {
         "fecha": "2026-10-15",
-        "valor": 22729452.0
+        "valor": 22730693.0
       },
       {
         "fecha": "2026-10-16",
-        "valor": 22778315.0
+        "valor": 22779713.0
       },
       {
         "fecha": "2026-10-19",
-        "valor": 23098279.0
+        "valor": 23099663.0
       },
       {
         "fecha": "2026-10-20",
-        "valor": 23705746.0
+        "valor": 23706549.0
       },
       {
         "fecha": "2026-10-21",
-        "valor": 23921388.0
+        "valor": 23922088.0
       },
       {
         "fecha": "2026-10-22",
-        "valor": 24002704.0
+        "valor": 24005590.0
       },
       {
         "fecha": "2026-10-23",
-        "valor": 24220690.0
+        "valor": 24223846.0
       },
       {
         "fecha": "2026-10-26",
-        "valor": 24701223.0
+        "valor": 24703104.0
       },
       {
         "fecha": "2026-10-27",
-        "valor": 25376861.0
+        "valor": 25380390.0
       },
       {
         "fecha": "2026-10-28",
-        "valor": 25537869.0
+        "valor": 25541842.0
       },
       {
         "fecha": "2026-10-29",
-        "valor": 25621714.0
+        "valor": 25623114.0
       },
       {
         "fecha": "2026-10-30",
@@ -85243,42 +85239,42 @@
       },
       {
         "fecha": "2026-11-27",
-        "valor": 26102227.0
+        "valor": 26105476.0
       },
       {
         "fecha": "2026-11-30",
-        "valor": 26378187.0
+        "valor": 26381436.0
       },
       {
         "fecha": "2026-12-01",
-        "valor": 26324625.0
+        "valor": 26327874.0
       },
       {
         "fecha": "2026-12-02",
-        "valor": 26177556.0
+        "valor": 26180805.0
       },
       {
         "fecha": "2026-12-03",
-        "valor": 25220625.0
+        "valor": 25223874.0
       },
       {
         "fecha": "2026-12-04",
-        "valor": 24558948.0
+        "valor": 24643847.0
       },
       {
         "fecha": "2026-12-09",
-        "valor": 23455774.0
+        "valor": 23459023.0
       },
       {
         "fecha": "2026-12-10",
-        "valor": 23523365.0
+        "valor": 23533201.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "valor": 23410501.0
       }
     ],
     "123": [
-      {
-        "fecha": "2022-10-24",
-        "valor": 252.0
-      },
       {
         "fecha": "2022-10-25",
         "valor": 258.0
@@ -89109,7 +89105,7 @@
       },
       {
         "fecha": "2026-10-05",
-        "valor": 696.0
+        "valor": 695.0
       },
       {
         "fecha": "2026-10-06",
@@ -89161,7 +89157,7 @@
       },
       {
         "fecha": "2026-10-23",
-        "valor": 681.0
+        "valor": 680.0
       },
       {
         "fecha": "2026-10-26",
@@ -89265,7 +89261,7 @@
       },
       {
         "fecha": "2026-12-04",
-        "valor": 577.0
+        "valor": 589.0
       },
       {
         "fecha": "2026-12-09",
@@ -89274,6 +89270,10 @@
       {
         "fecha": "2026-12-10",
         "valor": 580.0
+      },
+      {
+        "fecha": "2026-12-11",
+        "valor": 596.0
       }
     ],
     "883": [
@@ -93163,160 +93163,160 @@
     {
       "idVariable": 1,
       "descripcion": "Reservas internacionales",
-      "ultValorInformado": 49688.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 49734.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de USD",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 4,
       "descripcion": "Tipo de cambio minorista (promedio vendedor)",
-      "ultValorInformado": 1653.98,
-      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 1646.68,
+      "ultFechaInformada": "2026-12-16",
       "unidadExpresion": "Pesos argentinos por dólar estadounidense",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 5,
       "descripcion": "Tipo de cambio mayorista de referencia",
-      "ultValorInformado": 1627.9758,
-      "ultFechaInformada": "2026-12-15",
+      "ultValorInformado": 1620.6107,
+      "ultFechaInformada": "2026-12-16",
       "unidadExpresion": "Pesos argentinos por dólar estadounidense",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 7,
       "descripcion": "Tasa de interés BADLAR de bancos privados",
-      "ultValorInformado": 22.8125,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 23.6875,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 8,
       "descripcion": "Tasa de interés TM20 de bancos privados",
-      "ultValorInformado": 23.375,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 24.125,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 11,
       "descripcion": "Tasa de interés de préstamos entre entidades financiera privadas (BAIBAR)",
-      "ultValorInformado": 24.07,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 22.88,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 12,
       "descripcion": "Tasa de interés de depósitos a 30 días de plazo en entidades financieras",
-      "ultValorInformado": 21.41,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 22.31,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 13,
       "descripcion": "Tasa de interés por adelantos en cuenta corriente",
-      "ultValorInformado": 29.57,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 29.45,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 14,
       "descripcion": "Tasa de interés de préstamos personales",
-      "ultValorInformado": 65.99,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 62.96,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 15,
       "descripcion": "Base monetaria",
-      "ultValorInformado": 51677879.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 52219994.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 16,
       "descripcion": "Circulación monetaria",
-      "ultValorInformado": 31037775.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 31176851.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 17,
       "descripcion": "Billetes y monedas en poder del público",
-      "ultValorInformado": 28235885.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 28355628.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 18,
       "descripcion": "Efectivo en entidades financieras.",
-      "ultValorInformado": 2801890.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 2821223.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 19,
       "descripcion": "Depósitos de las entidades financieras en cuenta corriente en el BCRA",
-      "ultValorInformado": 20640104.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 21043143.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 21,
       "descripcion": "Depósitos en efectivo en las entidades financieras",
-      "ultValorInformado": 264370276.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 264410900.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 22,
       "descripcion": "Depósitos en efectivo en las entidades financieras en cuentas corrientes(neto de utilización FUCO)",
-      "ultValorInformado": 38954644.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 40620135.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 23,
       "descripcion": "Depósitos en efectivo en las entidades financieras en cajas de ahorro",
-      "ultValorInformado": 87215923.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 87084908.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 24,
       "descripcion": "Depósitos a plazo en efectivo en las entidades financieras (incluye inversiones y excluye CEDROs)",
-      "ultValorInformado": 120243726.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 119290420.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 25,
       "descripcion": "Variación interanual del promedio móvil de 30 días del M2 privado.",
-      "ultValorInformado": 23.5,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 22.4,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En porcentaje",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 26,
       "descripcion": "Préstamos de las entidades financieras al sector privado",
-      "ultValorInformado": 157504675.0,
-      "ultFechaInformada": "2026-12-11",
+      "ultValorInformado": 157559512.0,
+      "ultFechaInformada": "2026-12-14",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Principales Variables"
     },
@@ -93347,72 +93347,72 @@
     {
       "idVariable": 30,
       "descripcion": "Coeficiente de estabilización de referencia (base 2.2.02=1)",
-      "ultValorInformado": 890.27605952688,
-      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 890.70374206907,
+      "ultFechaInformada": "2026-12-17",
       "unidadExpresion": "Índice base 2.2.02=1",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 31,
       "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
-      "ultValorInformado": 2247.16,
-      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 2248.24,
+      "ultFechaInformada": "2026-12-17",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 32,
       "descripcion": "Unidad de vivienda (base 31.3.16=14.05)",
-      "ultValorInformado": 1635.26,
-      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 1636.18,
+      "ultFechaInformada": "2026-12-17",
       "unidadExpresion": "En ARS",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 35,
       "descripcion": "Tasa de interés BADLAR de bancos privados",
-      "ultValorInformado": 25.34,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 26.42,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje efectivo anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 40,
       "descripcion": "Índice para Contratos de Locación (base 30.6.20=1)",
-      "ultValorInformado": 38.27,
-      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 38.3,
+      "ultFechaInformada": "2026-12-17",
       "unidadExpresion": "Índice base 30.6.20=1",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 43,
       "descripcion": "Tasa de interés Comunicado P 14.290 (Uso de justicia)",
-      "ultValorInformado": 28324.7235,
-      "ultFechaInformada": "2026-12-16",
+      "ultValorInformado": 28339.114,
+      "ultFechaInformada": "2026-12-17",
       "unidadExpresion": "En porcentaje",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 44,
       "descripcion": "Tasa de interes TAMAR de bancos privados",
-      "ultValorInformado": 25.3125,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 25.125,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 45,
       "descripcion": "Tasa de interés TAMAR de bancos privados",
-      "ultValorInformado": 28.45,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 28.21,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje efectivo anual",
       "categoria": "Principales Variables"
     },
     {
       "idVariable": 46,
       "descripcion": "Total de factores de explicación de la base monetaria",
-      "ultValorInformado": 349237.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1297715.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93420,7 +93420,7 @@
       "idVariable": 47,
       "descripcion": "Efecto monetario de las compras netas de divisas al sector privado y otros",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93428,7 +93428,7 @@
       "idVariable": 48,
       "descripcion": "Efecto monetario de las compras netas de divisas al tesoro nacional",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93436,7 +93436,7 @@
       "idVariable": 49,
       "descripcion": "Efecto monetario de los adelantos transitorios al tesoro nacional",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93444,15 +93444,15 @@
       "idVariable": 50,
       "descripcion": "Efecto monetario de las transferencia de utilidades al tesoro nacional",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 51,
       "descripcion": "Efecto monetario del resto de operaciones con el tesoro nacional",
-      "ultValorInformado": 72278.3386,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 5965.4822,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93460,7 +93460,7 @@
       "idVariable": 52,
       "descripcion": "Efecto monetario de las operaciones de pases",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93468,7 +93468,7 @@
       "idVariable": 53,
       "descripcion": "Efecto monetario de las LELIQ y NOTALQ",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93476,7 +93476,7 @@
       "idVariable": 54,
       "descripcion": "Efecto monetario de los redescuentos y adelantos",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93484,7 +93484,7 @@
       "idVariable": 55,
       "descripcion": "Efecto monetario de los intereses, primas y remuneración de cuentas corrientes asociados a op. de pases, LELIQ, NOTALQ, redescuentos y adel.",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93492,7 +93492,7 @@
       "idVariable": 56,
       "descripcion": "Efecto monetario de las LEBAC y NOBAC",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93500,7 +93500,7 @@
       "idVariable": 57,
       "descripcion": "Efecto monetario del rescate de cuasimonedas",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93508,31 +93508,31 @@
       "idVariable": 58,
       "descripcion": "Efecto monetario de las operaciones con letras fiscales de liquidez",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 59,
       "descripcion": "Efecto monetario de otras operaciones que explican la variación de la base monetaria",
-      "ultValorInformado": 276958.6614,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1291749.5178,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 60,
       "descripcion": "Billetes y monedas en poder del público",
-      "ultValorInformado": 55251.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 192393.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 61,
       "descripcion": "Billetes y monedas en entidades financieras",
-      "ultValorInformado": -14111.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": -200165.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93540,23 +93540,23 @@
       "idVariable": 62,
       "descripcion": "Cheques cancelatorios",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 63,
       "descripcion": "Cuentas corrientes en pesos en el BCRA",
-      "ultValorInformado": 308097.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1305487.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 64,
       "descripcion": "Base monetaria",
-      "ultValorInformado": 349237.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1297715.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93564,31 +93564,31 @@
       "idVariable": 65,
       "descripcion": "Cuasimonedas",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 66,
       "descripcion": "Base monetaria más cuasimonedas",
-      "ultValorInformado": 349237.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1297715.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 67,
       "descripcion": "Billetes y monedas en poder del público",
-      "ultValorInformado": 28042101.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 28234496.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 68,
       "descripcion": "Billetes y monedas en entidades financieras",
-      "ultValorInformado": 3003446.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 2803279.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93596,23 +93596,23 @@
       "idVariable": 69,
       "descripcion": "Cheques cancelatorios",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 70,
       "descripcion": "Cuentas corrientes en pesos en el BCRA",
-      "ultValorInformado": 19334617.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 20640104.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 71,
       "descripcion": "Base monetaria",
-      "ultValorInformado": 50380164.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 51677879.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93620,31 +93620,31 @@
       "idVariable": 72,
       "descripcion": "Cuasimonedas",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 73,
       "descripcion": "Base monetaria más cuasimonedas",
-      "ultValorInformado": 50380164.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 51677879.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 74,
       "descripcion": "Reservas internacionales (excluidas asignaciones deg 2009)",
-      "ultValorInformado": 49601.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 49688.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 75,
       "descripcion": "Oro, divisas, colocaciones a plazo y otros activos de reserva",
-      "ultValorInformado": 49601.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 49688.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
@@ -93652,15 +93652,15 @@
       "idVariable": 76,
       "descripcion": "Divisas-pase pasivo en dólares con el exterior",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 77,
       "descripcion": "Reservas internacionales",
-      "ultValorInformado": 279.441,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 87.5159,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
@@ -93668,39 +93668,39 @@
       "idVariable": 78,
       "descripcion": "Variación de reservas internacionales por compra de divisas",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 79,
       "descripcion": "Variación de reservas internacionales por operaciones con organismos internacionales",
-      "ultValorInformado": 179.3679,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": -62.424,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 80,
       "descripcion": "Variación de reservas internacionales por otras operaciones del sector público",
-      "ultValorInformado": 44.72,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 10.0289,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 81,
       "descripcion": "Variación de reservas internacionales por efectivo mínimo",
-      "ultValorInformado": 30.4794,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 208.7915,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 82,
       "descripcion": "Variación de reservas internacionales por otras operaciones no incluidas en otros rubros",
-      "ultValorInformado": 24.8738,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": -68.8804,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
@@ -93708,55 +93708,55 @@
       "idVariable": 83,
       "descripcion": "Asignaciones de DEGS del año 2009",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 84,
       "descripcion": "Tipo de cambio de valuación contable",
-      "ultValorInformado": 1628.0915,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1629.1393,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "Pesos argentinos por dólar estadounidense",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 85,
       "descripcion": "Cuentas corrientes de los sectores público y privado no financieros",
-      "ultValorInformado": 38702495.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 38848964.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 86,
       "descripcion": "Cajas de ahorro de los sectores público y privado no financieros",
-      "ultValorInformado": 32538328.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 33091606.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 87,
       "descripcion": "Depósitos a plazo no ajustables por CER/UVAS de los sectores público y privado no financieros",
-      "ultValorInformado": 95808329.668,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 96153903.002,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 88,
       "descripcion": "Depósitos a plazo ajustables por CER/UVAS de los sectores público y privado no financieros",
-      "ultValorInformado": 2054965.332,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 2084408.998,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 89,
       "descripcion": "Otros depósitos de los sectores público y privado no financieros",
-      "ultValorInformado": 3911124.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 4282690.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93764,15 +93764,15 @@
       "idVariable": 90,
       "descripcion": "Cedros con cer de los sectores público y privado no financieros",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 91,
       "descripcion": "Depósitos en pesos de los sectores público y privados no financieros (incluye cedros)",
-      "ultValorInformado": 173015242.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 174461572.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93780,55 +93780,55 @@
       "idVariable": 92,
       "descripcion": "BODEN de los sectores público y privado no financieros",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 93,
       "descripcion": "Depósitos de los sectores público y privados no financieros (incluye cedro y BODEN)",
-      "ultValorInformado": 173015242.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 174461572.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 94,
       "descripcion": "Cuentas corrientes del sector privado no financiero",
-      "ultValorInformado": 23558020.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 23101317.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 95,
       "descripcion": "Cajas de ahorro del sector privado no financiero",
-      "ultValorInformado": 31791450.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 32321146.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 96,
       "descripcion": "Depósitos a plazo no ajustables por CER/UVAS del sector privado no financiero",
-      "ultValorInformado": 71066228.668,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 70959575.002,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 97,
       "descripcion": "Depósitos a plazo ajustables por CER/UVAS del sector privado no financiero",
-      "ultValorInformado": 1360981.332,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1405424.998,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 98,
       "descripcion": "Otros depósitos del sector privado no financiero",
-      "ultValorInformado": 2594640.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 2793062.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93836,15 +93836,15 @@
       "idVariable": 99,
       "descripcion": "Cedros con cer del sector privado no financiero",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 100,
       "descripcion": "Depósitos del sector privado no financiero (incluye cedros)",
-      "ultValorInformado": 130371320.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 130580525.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -93852,167 +93852,167 @@
       "idVariable": 101,
       "descripcion": "BODEN del sector privado no financiero",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 102,
       "descripcion": "Depósitos del sector privado no financiero (incluye cedro y BODEN)",
-      "ultValorInformado": 130371320.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 130580525.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 103,
       "descripcion": "Depósitos  de los sectores público y privado no financieros",
-      "ultValorInformado": 76139327.089,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 76367533.8268,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 104,
       "descripcion": "Depósitos del sector privado no financiero",
-      "ultValorInformado": 72329592.979,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 72568380.9792,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 105,
       "descripcion": "Depósitos  de los sectores público y privado no financieros",
-      "ultValorInformado": 249154569.089,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 250829105.8268,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 106,
       "descripcion": "Depósitos del sector privado no financiero",
-      "ultValorInformado": 202700912.979,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 203148905.9792,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 107,
       "descripcion": "Depósitos  de los sectores público y privado no financieros",
-      "ultValorInformado": 46766.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 46876.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 108,
       "descripcion": "Depósitos del sector privado no financiero",
-      "ultValorInformado": 44426.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 44544.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 109,
       "descripcion": "M2",
-      "ultValorInformado": 99282924.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 100175066.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 110,
       "descripcion": "Préstamos otorgados mediante adelantos en cuenta al sector privado",
-      "ultValorInformado": 13542197.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 13118162.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 111,
       "descripcion": "Préstamos otorgados mediante documentos al sector privado",
-      "ultValorInformado": 29058626.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 29158895.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 112,
       "descripcion": "Préstamos hipotecaríos otorgados al sector privado",
-      "ultValorInformado": 10250065.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 10271718.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 113,
       "descripcion": "Préstamos prendaríos otorgados al sector privado",
-      "ultValorInformado": 6757864.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 6771446.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 114,
       "descripcion": "Préstamos personales otorgados al sector privado",
-      "ultValorInformado": 22857457.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 22889808.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 115,
       "descripcion": "Préstamos mediante tarjeta de créditos otorgados al sector privado",
-      "ultValorInformado": 23523365.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 23410501.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 116,
       "descripcion": "Otros préstamos otorgados al sector privado",
-      "ultValorInformado": 7650540.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 7646583.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 117,
       "descripcion": "Préstamos otorgados al sector privado",
-      "ultValorInformado": 113640114.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 113267113.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 118,
       "descripcion": "Préstamos en cuenta corriente otorgados al sector privado",
-      "ultValorInformado": 351.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 363.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 119,
       "descripcion": "Préstamos documentaríos otorgados al sector privado",
-      "ultValorInformado": 19377.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 19229.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 120,
       "descripcion": "Préstamos hipotecaríos otorgados al sector privado",
-      "ultValorInformado": 937.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 939.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 121,
       "descripcion": "Préstamos prendaríos otorgados al sector privado",
-      "ultValorInformado": 1405.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 1402.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
@@ -94020,183 +94020,183 @@
       "idVariable": 122,
       "descripcion": "Préstamos personales otorgados al sector privado",
       "ultValorInformado": 4.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 123,
       "descripcion": "Préstamos en tarjeta de créditos otorgados al sector privado",
-      "ultValorInformado": 580.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 596.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 124,
       "descripcion": "Otros préstamos otorgados al sector privado",
-      "ultValorInformado": 4075.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 4099.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 125,
       "descripcion": "Préstamos otorgados al sector privado",
-      "ultValorInformado": 26729.0,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 26632.0,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 126,
       "descripcion": "Préstamos otorgados al sector privado",
-      "ultValorInformado": 43517257.7035,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 43387237.8376,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 127,
       "descripcion": "Préstamos otorgados al sector privado",
-      "ultValorInformado": 157157371.7035,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 156654350.8376,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 135,
       "descripcion": "Tasa de interés TAMAR de bancos públicos y privados",
-      "ultValorInformado": 23.8125,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 24.375,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 136,
       "descripcion": "Tasa de interés TAMAR de bancos privados",
-      "ultValorInformado": 25.3125,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 25.125,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 137,
       "descripcion": "Tasa de interés TAMAR de bancos privados",
-      "ultValorInformado": 28.4484,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 28.213,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje efectivo anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 138,
       "descripcion": "Tasa de interés BADLAR de bancos públicos y privados",
-      "ultValorInformado": 21.875,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 23.1875,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 139,
       "descripcion": "Tasa de interés BADLAR de bancos privados",
-      "ultValorInformado": 22.8125,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 23.6875,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 140,
       "descripcion": "Tasa de interés BADLAR de bancos privados",
-      "ultValorInformado": 25.3417,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 26.4212,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje efectivo anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 141,
       "descripcion": "Tasa de interés TM20 de bancos públicos y privados",
-      "ultValorInformado": 22.375,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 23.5625,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 142,
       "descripcion": "Tasa de interésTM20 de bancos privados",
-      "ultValorInformado": 23.375,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 24.125,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 143,
       "descripcion": "Tasa de interés TM20 de bancos privados",
-      "ultValorInformado": 26.0347,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 26.9641,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje efectivo anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 144,
       "descripcion": "Tasa de interés de préstamos personales otorgados al sector privado",
-      "ultValorInformado": 65.99,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 62.96,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 145,
       "descripcion": "Tasa de interés de adelantos en cuenta corriente, con acuerdo de 1 a 7 días y de 10 millones o más, a empresas del sector privado",
-      "ultValorInformado": 29.57,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 29.45,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 146,
       "descripcion": "Tasa de interés de préstamos entre bancos privados (BAIBAR)",
-      "ultValorInformado": 24.07,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 22.88,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 147,
       "descripcion": "Préstamos entre bancos privados (BAIBAR)",
-      "ultValorInformado": 226207.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 223677.0,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 148,
       "descripcion": "Tasa de interés de préstamos entre entidades financieras locales",
-      "ultValorInformado": 23.4,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 23.34,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 149,
       "descripcion": "Préstamos entre entidades financieras locales",
-      "ultValorInformado": 488288.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 537410.0,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 150,
       "descripcion": "Tasa de interés por operaciones de pases entre terceros a 1 día",
-      "ultValorInformado": 24.62,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 24.72,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En porcentaje nominal anual",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 151,
       "descripcion": "Operaciones de pases entre terceros a 1 día",
-      "ultValorInformado": 2505030.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 2504811.0,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94204,7 +94204,7 @@
       "idVariable": 152,
       "descripcion": "Pases pasivos para el BCRA (incluye pases pasivos con fci)",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94212,7 +94212,7 @@
       "idVariable": 153,
       "descripcion": "Pases pasivos para el BCRA con fondos comunes de inversión",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94220,7 +94220,7 @@
       "idVariable": 154,
       "descripcion": "Pases activos para el BCRA",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94228,15 +94228,15 @@
       "idVariable": 155,
       "descripcion": "LELIQ y NOTALQ",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 156,
       "descripcion": "LEBAC y NOBAC , LEGAR y LEMIN",
-      "ultValorInformado": 229266.6303,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 231835.3712,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94244,7 +94244,7 @@
       "idVariable": 157,
       "descripcion": "LEBAC y NOBAC  de entidades financieras",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94252,7 +94252,7 @@
       "idVariable": 158,
       "descripcion": "LEBAC, LEDIV y BOPREAL",
       "ultValorInformado": 4889.69,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de USD",
       "categoria": "Series.xlsm"
     },
@@ -94260,7 +94260,7 @@
       "idVariable": 159,
       "descripcion": "NOCOM",
       "ultValorInformado": 0.0,
-      "ultFechaInformada": "2026-12-14",
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
@@ -94563,16 +94563,16 @@
     {
       "idVariable": 197,
       "descripcion": "M2 transaccional del sector privado",
-      "ultValorInformado": 69553835.546,
-      "ultFechaInformada": "2026-12-10",
+      "ultValorInformado": 69351818.326,
+      "ultFechaInformada": "2026-12-11",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
     {
       "idVariable": 198,
       "descripcion": "Otros",
-      "ultValorInformado": -415729.0082,
-      "ultFechaInformada": "2026-12-14",
+      "ultValorInformado": 100560.4009,
+      "ultFechaInformada": "2026-12-15",
       "unidadExpresion": "En millones de ARS",
       "categoria": "Series.xlsm"
     },
